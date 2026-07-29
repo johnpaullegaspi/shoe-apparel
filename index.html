@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- =====================================================
+       UPDATE THIS META TITLE FOR SEO
+       Keep under 60 characters for best display
+       ===================================================== -->
+  <title>Velocity — Premium Footwear & Apparel</title>
+  <!-- =====================================================
+       UPDATE THIS META DESCRIPTION FOR SEO
+       Maximum recommended length: 160 characters
+       ===================================================== -->
+  <meta name="description" content="Discover premium footwear and apparel engineered for performance, comfort, and everyday style. Explore men's and women's collections.">
+  <meta name="keywords" content="premium shoes, athletic footwear, running shoes, sportswear, apparel">
+  <meta name="author" content="Velocity">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Velocity — Premium Footwear & Apparel">
+  <meta property="og:description" content="Premium footwear and apparel engineered for performance, comfort, and everyday style.">
+  <meta property="og:type" content="website">
+  <!-- =====================================================
+       UPDATE THIS OG URL AFTER DEPLOYMENT
+       Example: https://www.yourbrand.com
+       ===================================================== -->
+  <meta property="og:url" content="https://velocity-brand.netlify.app">
+  <meta property="og:site_name" content="Velocity">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Velocity — Premium Footwear & Apparel">
+  <meta name="twitter:description" content="Premium footwear and apparel engineered for performance, comfort, and everyday style.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Velocity",
+    "url": "https://velocity-brand.netlify.app",
+    "logo": "https://velocity-brand.netlify.app/assets/images/logo.png",
+    "description": "Premium footwear and apparel engineered for performance, comfort, and everyday style.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-123-4567",
+      "contactType": "customer service",
+      "email": "hello@velocity.com"
+    },
+    "sameAs": [
+      "https://facebook.com/velocity",
+      "https://instagram.com/velocity",
+      "https://twitter.com/velocity"
+    ]
+  }
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<!-- ======================================================
+     NAVIGATION
+     ====================================================== -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Velocity Home">
+      <span style="font-size:1.5rem">⚡</span>
+      <span>Velocity</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link is-active">Home</a>
+      <a href="collections.html" class="nav-link">Collections</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="gallery.html" class="nav-link">Gallery</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Inquire Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="mobile-drawer-backdrop"></div>
+  <div class="mobile-drawer-panel">
+    <a href="index.html" class="mobile-drawer-link">Home</a>
+    <a href="collections.html" class="mobile-drawer-link">Collections</a>
+    <a href="about.html" class="mobile-drawer-link">About</a>
+    <a href="gallery.html" class="mobile-drawer-link">Gallery</a>
+    <a href="contact.html" class="mobile-drawer-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary mobile-drawer-cta">Inquire Now</a>
+  </div>
+</div>
+
+<!-- ======================================================
+     HERO SECTION
+     Content loaded from: content/hero.json
+     ====================================================== -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1920&h=1080&fit=crop&q=80" alt="Athletic footwear lifestyle shot" loading="eager">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge animate-on-scroll">
+        <span class="hero-badge-dot"></span>
+        <span>New Season</span>
+      </div>
+      <h1 class="hero-title animate-on-scroll delay-100">
+        Move Beyond Limits.
+      </h1>
+      <p class="hero-subtitle animate-on-scroll delay-200">
+        Premium footwear and apparel engineered for performance, comfort, and everyday style.
+      </p>
+      <div class="hero-ctas animate-on-scroll delay-300">
+        <a href="collections.html?gender=men" class="btn btn-primary btn-lg">
+          Explore Men's Collection
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="collections.html?gender=women" class="btn btn-outline-white btn-lg">
+          Explore Women's Collection
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+  </div>
+</section>
+
+<!-- ======================================================
+     FEATURED CATEGORIES
+     Content loaded from: content/categories.json
+     ====================================================== -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Shop by Category</span>
+      <h2 class="section-title">Find Your Perfect Fit</h2>
+      <p class="section-subtitle">Explore our range of categories designed for every activity and style.</p>
+    </div>
+    <div class="categories-grid" id="categoriesGrid">
+      <!-- Categories injected by JS from content/categories.json -->
+      <a href="collections.html?category=running" class="category-card animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=800&fit=crop&q=80" alt="Running" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Running</h3>
+          <p class="category-card-desc">Speed meets comfort</p>
+        </div>
+      </a>
+      <a href="collections.html?category=basketball" class="category-card animate-on-scroll delay-100">
+        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=800&fit=crop&q=80" alt="Basketball" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Basketball</h3>
+          <p class="category-card-desc">Dominate the court</p>
+        </div>
+      </a>
+      <a href="collections.html?category=lifestyle" class="category-card animate-on-scroll delay-200">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=800&fit=crop&q=80" alt="Lifestyle" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Lifestyle</h3>
+          <p class="category-card-desc">Style for every day</p>
+        </div>
+      </a>
+      <a href="collections.html?category=training" class="category-card animate-on-scroll delay-300">
+        <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=600&h=800&fit=crop&q=80" alt="Training" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Training</h3>
+          <p class="category-card-desc">Push your limits</p>
+        </div>
+      </a>
+      <a href="collections.html?category=walking" class="category-card animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=800&fit=crop&q=80" alt="Walking" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Walking</h3>
+          <p class="category-card-desc">All-day comfort</p>
+        </div>
+      </a>
+      <a href="collections.html?category=outdoor" class="category-card animate-on-scroll delay-100">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=800&fit=crop&q=80" alt="Outdoor" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Outdoor</h3>
+          <p class="category-card-desc">Adventure ready</p>
+        </div>
+      </a>
+      <a href="collections.html?category=sneakers" class="category-card animate-on-scroll delay-200">
+        <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&h=800&fit=crop&q=80" alt="Sneakers" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Sneakers</h3>
+          <p class="category-card-desc">Iconic designs</p>
+        </div>
+      </a>
+      <a href="collections.html?category=apparel" class="category-card animate-on-scroll delay-300">
+        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&h=800&fit=crop&q=80" alt="Apparel" loading="lazy">
+        <div class="category-card-overlay">
+          <h3 class="category-card-title">Apparel</h3>
+          <p class="category-card-desc">Performance wear</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     FEATURED PRODUCTS
+     Content loaded from: content/products.json
+     ====================================================== -->
+<section class="section" id="featured" style="background:var(--color-gray-50)">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Featured</span>
+      <h2 class="section-title">Fan Favorites</h2>
+      <p class="section-subtitle">Our most loved styles, chosen by athletes and everyday wearers alike.</p>
+    </div>
+    <div class="products-grid" id="featuredProducts">
+      <!-- Products injected by JS -->
+      <div class="product-card animate-on-scroll" data-category="running">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&q=80" alt="Velocity Air Pro" loading="lazy">
+          <span class="product-card-badge">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Running</div>
+          <h3 class="product-card-name">Velocity Air Pro</h3>
+          <p class="product-card-desc">Ultra-lightweight running shoe with responsive cushioning.</p>
+          <div class="product-card-colors">
+            <span class="product-card-color" style="background:#EF4444"></span>
+            <span class="product-card-color" style="background:#1F2937"></span>
+            <span class="product-card-color" style="background:#FFFFFF"></span>
+          </div>
+          <a href="product.html?id=v1" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card animate-on-scroll delay-100" data-category="basketball">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&q=80" alt="Velocity Court Elite" loading="lazy">
+          <span class="product-card-badge">Best Seller</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Basketball</div>
+          <h3 class="product-card-name">Velocity Court Elite</h3>
+          <p class="product-card-desc">High-top basketball shoe with ankle support and court-gripping traction.</p>
+          <div class="product-card-colors">
+            <span class="product-card-color" style="background:#1F2937"></span>
+            <span class="product-card-color" style="background:#F59E0B"></span>
+            <span class="product-card-color" style="background:#FFFFFF"></span>
+          </div>
+          <a href="product.html?id=v2" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card animate-on-scroll delay-200" data-category="lifestyle">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&q=80" alt="Velocity Street" loading="lazy">
+          <span class="product-card-badge">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Lifestyle</div>
+          <h3 class="product-card-name">Velocity Street</h3>
+          <p class="product-card-desc">Casual sneaker with modern silhouette and all-day comfort.</p>
+          <div class="product-card-colors">
+            <span class="product-card-color" style="background:#EC4899"></span>
+            <span class="product-card-color" style="background:#1F2937"></span>
+            <span class="product-card-color" style="background:#F3F4F6"></span>
+          </div>
+          <a href="product.html?id=v3" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card animate-on-scroll delay-300" data-category="training">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=600&h=600&fit=crop&q=80" alt="Velocity Trainer X" loading="lazy">
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Training</div>
+          <h3 class="product-card-name">Velocity Trainer X</h3>
+          <p class="product-card-desc">Cross-training shoe built for gym sessions and HIIT workouts.</p>
+          <div class="product-card-colors">
+            <span class="product-card-color" style="background:#1F2937"></span>
+            <span class="product-card-color" style="background:#10B981"></span>
+            <span class="product-card-color" style="background:#FFFFFF"></span>
+          </div>
+          <a href="product.html?id=v4" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     NEW ARRIVALS — Horizontal Scroll
+     ====================================================== -->
+<section class="section" id="arrivals">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Just Dropped</span>
+      <h2 class="section-title">New Arrivals</h2>
+      <p class="section-subtitle">The latest additions to our lineup.</p>
+    </div>
+    <div class="arrivals-scroll" id="arrivalsScroll">
+      <div class="product-card" data-category="running">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&q=80" alt="Velocity Air Pro" loading="lazy">
+          <span class="product-card-badge">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Running</div>
+          <h3 class="product-card-name">Velocity Air Pro</h3>
+          <a href="product.html?id=v1" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card" data-category="lifestyle">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&q=80" alt="Velocity Street" loading="lazy">
+          <span class="product-card-badge">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Lifestyle</div>
+          <h3 class="product-card-name">Velocity Street</h3>
+          <a href="product.html?id=v3" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card" data-category="outdoor">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=600&fit=crop&q=80" alt="Velocity Trail Blazer" loading="lazy">
+          <span class="product-card-badge">New</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Outdoor</div>
+          <h3 class="product-card-name">Velocity Trail Blazer</h3>
+          <a href="product.html?id=v6" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card" data-category="sneakers">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&h=600&fit=crop&q=80" alt="Velocity Classic Low" loading="lazy">
+          <span class="product-card-badge">Best Seller</span>
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Sneakers</div>
+          <h3 class="product-card-name">Velocity Classic Low</h3>
+          <a href="product.html?id=v7" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card" data-category="walking">
+        <div class="product-card-image">
+          <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop&q=80" alt="Velocity Walk Comfort" loading="lazy">
+        </div>
+        <div class="product-card-info">
+          <div class="product-card-category">Walking</div>
+          <h3 class="product-card-name">Velocity Walk Comfort</h3>
+          <a href="product.html?id=v5" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     SEASONAL COLLECTIONS
+     Content loaded from: content/collections.json
+     ====================================================== -->
+<section class="section section-dark" id="seasonal">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Collections</span>
+      <h2 class="section-title">Seasonal Campaigns</h2>
+      <p class="section-subtitle">Curated collections for every season and every reason.</p>
+    </div>
+    <div class="collections-grid" id="collectionsGrid">
+      <a href="collections.html?collection=summer" class="collection-card animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&h=750&fit=crop&q=80" alt="Summer Collection" loading="lazy">
+        <div class="collection-card-overlay">
+          <span class="collection-card-label">Summer 2026</span>
+          <h3 class="collection-card-title">Summer Collection</h3>
+          <p class="collection-card-desc">Lightweight designs for hot days and active lifestyles.</p>
+        </div>
+      </a>
+      <a href="collections.html?collection=running" class="collection-card animate-on-scroll delay-100">
+        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=1200&h=750&fit=crop&q=80" alt="Running Essentials" loading="lazy">
+        <div class="collection-card-overlay">
+          <span class="collection-card-label">Performance</span>
+          <h3 class="collection-card-title">Running Essentials</h3>
+          <p class="collection-card-desc">Everything you need to hit the pavement with confidence.</p>
+        </div>
+      </a>
+      <a href="collections.html?collection=lifestyle" class="collection-card animate-on-scroll delay-200">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=1200&h=750&fit=crop&q=80" alt="Urban Lifestyle" loading="lazy">
+        <div class="collection-card-overlay">
+          <span class="collection-card-label">Street Style</span>
+          <h3 class="collection-card-title">Urban Lifestyle</h3>
+          <p class="collection-card-desc">Street-ready style that transitions from day to night.</p>
+        </div>
+      </a>
+      <a href="collections.html?collection=outdoor" class="collection-card animate-on-scroll delay-300">
+        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=1200&h=750&fit=crop&q=80" alt="Outdoor Adventure" loading="lazy">
+        <div class="collection-card-overlay">
+          <span class="collection-card-label">Adventure</span>
+          <h3 class="collection-card-title">Outdoor Adventure</h3>
+          <p class="collection-card-desc">Gear built for trails, mountains, and everything in between.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     WHY CHOOSE US
+     ====================================================== -->
+<section class="section section-dark" id="why-us">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Why Us</span>
+      <h2 class="section-title">Built Different</h2>
+      <p class="section-subtitle">Four reasons why athletes and everyday wearers choose Velocity.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card animate-on-scroll">
+        <div class="feature-icon">💎</div>
+        <h3 class="feature-title">Premium Materials</h3>
+        <p class="feature-desc">Only the highest quality fabrics, foams, and leathers make it into our products.</p>
+      </div>
+      <div class="feature-card animate-on-scroll delay-100">
+        <div class="feature-icon">⚡</div>
+        <h3 class="feature-title">Innovative Design</h3>
+        <p class="feature-desc">Cutting-edge technology meets timeless aesthetics in every product we create.</p>
+      </div>
+      <div class="feature-card animate-on-scroll delay-200">
+        <div class="feature-icon">☁️</div>
+        <h3 class="feature-title">Exceptional Comfort</h3>
+        <p class="feature-desc">Engineered cushioning and ergonomic fits that feel great from the first step.</p>
+      </div>
+      <div class="feature-card animate-on-scroll delay-300">
+        <div class="feature-icon">🏆</div>
+        <h3 class="feature-title">Built for Performance</h3>
+        <p class="feature-desc">Tested by athletes at every level to ensure peak performance when it matters most.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     BRAND STORY
+     Content loaded from: content/brand.json
+     ====================================================== -->
+<section class="section" id="brand-story">
+  <div class="container">
+    <div class="brand-story-grid">
+      <div class="brand-story-image animate-on-scroll">
+        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=1000&fit=crop&q=80" alt="Velocity brand lifestyle" loading="lazy">
+      </div>
+      <div class="brand-story-content animate-on-scroll delay-200">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title" style="text-align:left">Born to Move</h2>
+        <p>Founded in 2015, Velocity began with a simple mission: create footwear and apparel that empowers athletes and everyday movers alike. We believe that the right gear can transform not just performance, but confidence.</p>
+        <p>Every product we design undergoes rigorous testing by athletes at every level. From professional runners to weekend warriors, we listen, iterate, and refine until every stitch serves a purpose.</p>
+        <div class="brand-values">
+          <span class="brand-value">Innovation</span>
+          <span class="brand-value">Sustainability</span>
+          <span class="brand-value">Performance</span>
+          <span class="brand-value">Community</span>
+        </div>
+        <a href="about.html" class="btn btn-primary" style="margin-top:var(--space-6)">
+          Read Our Story
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     TESTIMONIALS
+     Content loaded from: content/testimonials.json
+     ====================================================== -->
+<section class="section" id="testimonials" style="background:var(--color-gray-50)">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-title">What People Say</h2>
+      <p class="section-subtitle">Real stories from real wearers.</p>
+    </div>
+    <div class="testimonials-carousel" id="testimonialsCarousel">
+      <div class="testimonial-slide is-active">
+        <div class="testimonial-rating">★★★★★</div>
+        <blockquote class="testimonial-quote">"The most comfortable running shoes I've ever owned. My pace improved within the first week."</blockquote>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&q=80" alt="Marcus Chen" class="testimonial-avatar" loading="lazy">
+          <div>
+            <div class="testimonial-name">Marcus Chen</div>
+            <div class="testimonial-role">Marathon Runner</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="testimonial-rating">★★★★★</div>
+        <blockquote class="testimonial-quote">"Stylish enough for the office, comfortable enough for the gym. Best of both worlds."</blockquote>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&q=80" alt="Sarah Williams" class="testimonial-avatar" loading="lazy">
+          <div>
+            <div class="testimonial-name">Sarah Williams</div>
+            <div class="testimonial-role">Fitness Coach</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-slide">
+        <div class="testimonial-rating">★★★★★</div>
+        <blockquote class="testimonial-quote">"The quality is unmatched. These shoes have held up through months of daily training."</blockquote>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop&q=80" alt="James Rodriguez" class="testimonial-avatar" loading="lazy">
+          <div>
+            <div class="testimonial-name">James Rodriguez</div>
+            <div class="testimonial-role">Basketball Player</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-dots">
+        <button class="testimonial-dot is-active" aria-label="Testimonial 1"></button>
+        <button class="testimonial-dot" aria-label="Testimonial 2"></button>
+        <button class="testimonial-dot" aria-label="Testimonial 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     STORE LOCATOR
+     Content loaded from: content/stores.json
+     ====================================================== -->
+<section class="section" id="stores">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title">Store Locations</h2>
+      <p class="section-subtitle">Visit us in person and experience Velocity firsthand.</p>
+    </div>
+    <div class="store-grid" id="storeGrid">
+      <div class="store-card animate-on-scroll">
+        <h3 class="store-name">Velocity Flagship Store</h3>
+        <div class="store-address">
+          <span class="store-icon">📍</span>
+          <span>123 Performance Ave, Sport City, CA 90210</span>
+        </div>
+        <div class="store-hours">
+          <span class="store-icon">🕐</span>
+          <span>Mon–Sat: 10AM – 9PM | Sun: 11AM – 7PM</span>
+        </div>
+        <div class="store-phone">
+          <span class="store-icon">📞</span>
+          <span>+1 (555) 123-4567</span>
+        </div>
+      </div>
+      <div class="store-card animate-on-scroll delay-100">
+        <h3 class="store-name">Velocity Downtown</h3>
+        <div class="store-address">
+          <span class="store-icon">📍</span>
+          <span>456 Urban Blvd, Metro City, NY 10001</span>
+        </div>
+        <div class="store-hours">
+          <span class="store-icon">🕐</span>
+          <span>Mon–Sat: 10AM – 8PM | Sun: 12PM – 6PM</span>
+        </div>
+        <div class="store-phone">
+          <span class="store-icon">📞</span>
+          <span>+1 (555) 234-5678</span>
+        </div>
+      </div>
+      <div class="store-card animate-on-scroll delay-200">
+        <h3 class="store-name">Velocity Mall of America</h3>
+        <div class="store-address">
+          <span class="store-icon">📍</span>
+          <span>789 Mall Way, Bloomington, MN 55425</span>
+        </div>
+        <div class="store-hours">
+          <span class="store-icon">🕐</span>
+          <span>Mon–Sat: 10AM – 9PM | Sun: 11AM – 7PM</span>
+        </div>
+        <div class="store-phone">
+          <span class="store-icon">📞</span>
+          <span>+1 (555) 345-6789</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     NEWSLETTER
+     ====================================================== -->
+<section class="section" id="newsletter">
+  <div class="container">
+    <div class="newsletter animate-on-scroll">
+      <h2 class="newsletter-title">Stay in the Loop</h2>
+      <p class="newsletter-desc">Be the first to know about new drops, exclusive offers, and behind-the-scenes content.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" class="newsletter-input" placeholder="Enter your email" required aria-label="Email address">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     FOOTER
+     ====================================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span style="font-size:1.5rem">⚡</span>
+          <span>Velocity</span>
+        </div>
+        <p class="footer-desc">Premium footwear and apparel engineered for performance, comfort, and everyday style.</p>
+        <div class="footer-socials">
+          <!-- =====================================================
+               UPDATE THESE SOCIAL LINKS
+               Replace # with your actual social media URLs
+               ===================================================== -->
+          <a href="https://facebook.com/velocity" class="footer-social" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://instagram.com/velocity" class="footer-social" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://twitter.com/velocity" class="footer-social" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+          </a>
+          <a href="https://youtube.com/velocity" class="footer-social" aria-label="YouTube" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Company</h4>
+        <div class="footer-links">
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="collections.html" class="footer-link">Collections</a>
+          <a href="gallery.html" class="footer-link">Gallery</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Support</h4>
+        <div class="footer-links">
+          <a href="contact.html" class="footer-link">Store Locator</a>
+          <a href="contact.html" class="footer-link">FAQs</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-links">
+          <a href="mailto:hello@velocity.com" class="footer-link">hello@velocity.com</a>
+          <a href="tel:+15551234567" class="footer-link">+1 (555) 123-4567</a>
+          <span class="footer-link" style="cursor:default">123 Performance Ave<br>Sport City, CA 90210</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Velocity. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+</html>

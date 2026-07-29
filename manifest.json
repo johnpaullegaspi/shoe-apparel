@@ -1,0 +1,13 @@
+{
+  "name": "Velocity — Premium Footwear & Apparel",
+  "short_name": "Velocity",
+  "description": "Premium footwear and apparel engineered for performance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#2563EB",
+  "icons": [
+    { "src": "/assets/images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

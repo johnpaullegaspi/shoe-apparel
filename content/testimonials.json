@@ -1,0 +1,23 @@
+[
+  {
+    "quote": "The most comfortable running shoes I've ever owned. My pace improved within the first week.",
+    "name": "Marcus Chen",
+    "role": "Marathon Runner",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&q=80",
+    "rating": 5
+  },
+  {
+    "quote": "Stylish enough for the office, comfortable enough for the gym. Best of both worlds.",
+    "name": "Sarah Williams",
+    "role": "Fitness Coach",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&q=80",
+    "rating": 5
+  },
+  {
+    "quote": "The quality is unmatched. These shoes have held up through months of daily training.",
+    "name": "James Rodriguez",
+    "role": "Basketball Player",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop&q=80",
+    "rating": 5
+  }
+]

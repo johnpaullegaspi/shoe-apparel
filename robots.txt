@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://velocity-brand.netlify.app/sitemap.xml

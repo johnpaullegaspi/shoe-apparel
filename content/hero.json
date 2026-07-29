@@ -1,0 +1,11 @@
+{
+  "label": "New Season",
+  "title": "Move Beyond Limits.",
+  "highlight": "Beyond Limits",
+  "subtitle": "Premium footwear and apparel engineered for performance, comfort, and everyday style.",
+  "cta_primary": "Explore Men's Collection",
+  "cta_primary_url": "collections.html?gender=men",
+  "cta_secondary": "Explore Women's Collection",
+  "cta_secondary_url": "collections.html?gender=women",
+  "background_image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1920&h=1080&fit=crop&q=80"
+}

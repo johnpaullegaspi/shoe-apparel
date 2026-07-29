@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Velocity</title>
+  <meta name="description" content="View product details, features, materials, and available colors. Contact us to inquire.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo"><span style="font-size:1.5rem">⚡</span><span>Velocity</span></a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="collections.html" class="nav-link">Collections</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="gallery.html" class="nav-link">Gallery</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Inquire Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="mobile-drawer-backdrop"></div>
+  <div class="mobile-drawer-panel">
+    <a href="index.html" class="mobile-drawer-link">Home</a>
+    <a href="collections.html" class="mobile-drawer-link">Collections</a>
+    <a href="about.html" class="mobile-drawer-link">About</a>
+    <a href="gallery.html" class="mobile-drawer-link">Gallery</a>
+    <a href="contact.html" class="mobile-drawer-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary mobile-drawer-cta">Inquire Now</a>
+  </div>
+</div>
+
+<section class="product-detail">
+  <div class="container">
+    <div class="product-detail-grid">
+      <!-- Gallery -->
+      <div class="product-gallery animate-on-scroll">
+        <div class="product-gallery-main">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&h=1200&fit=crop&q=80" alt="Velocity Air Pro Main" loading="eager">
+        </div>
+        <div class="product-gallery-thumbs">
+          <div class="product-gallery-thumb is-active">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200&h=200&fit=crop&q=80" alt="View 1" loading="lazy">
+          </div>
+          <div class="product-gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=200&h=200&fit=crop&q=80" alt="View 2" loading="lazy">
+          </div>
+          <div class="product-gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=200&h=200&fit=crop&q=80" alt="View 3" loading="lazy">
+          </div>
+          <div class="product-gallery-thumb">
+            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=200&h=200&fit=crop&q=80" alt="View 4" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="animate-on-scroll delay-200">
+        <div class="product-detail-category">Running</div>
+        <h1 class="product-detail-name">Velocity Air Pro</h1>
+        <p class="product-detail-desc">Ultra-lightweight running shoe with responsive cushioning and breathable mesh upper. Designed for runners who demand speed without sacrificing comfort.</p>
+
+        <div class="product-features">
+          <h3 class="product-features-title">Key Features</h3>
+          <div class="product-feature-list">
+            <div class="product-feature-item">
+              <span class="product-feature-check"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Responsive foam midsole</span>
+            </div>
+            <div class="product-feature-item">
+              <span class="product-feature-check"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Breathable engineered mesh</span>
+            </div>
+            <div class="product-feature-item">
+              <span class="product-feature-check"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Durable rubber outsole</span>
+            </div>
+            <div class="product-feature-item">
+              <span class="product-feature-check"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Reflective details for low-light visibility</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-options">
+          <label class="product-option-label">Available Colors</label>
+          <div class="product-colors">
+            <span class="product-color is-active" style="background:#EF4444" title="Red"></span>
+            <span class="product-color" style="background:#1F2937" title="Black"></span>
+            <span class="product-color" style="background:#FFFFFF" title="White"></span>
+          </div>
+          <label class="product-option-label">Available Sizes</label>
+          <div class="product-sizes">
+            <span class="product-size">7</span>
+            <span class="product-size">7.5</span>
+            <span class="product-size">8</span>
+            <span class="product-size">8.5</span>
+            <span class="product-size">9</span>
+            <span class="product-size">9.5</span>
+            <span class="product-size">10</span>
+            <span class="product-size">10.5</span>
+            <span class="product-size">11</span>
+            <span class="product-size">12</span>
+          </div>
+        </div>
+
+        <div class="product-cta">
+          <a href="contact.html" class="btn btn-primary btn-lg">Inquire Now</a>
+          <a href="contact.html" class="btn btn-secondary btn-lg">Visit Our Store</a>
+        </div>
+
+        <div style="padding:var(--space-5); background:var(--color-gray-50); border-radius:var(--radius-lg); margin-top:var(--space-6)">
+          <p style="font-size:var(--text-sm); color:var(--color-gray-500); line-height:1.6">
+            <strong style="color:var(--color-black)">Interested in this product?</strong><br>
+            Contact us for availability, sizing advice, or to schedule a fitting at one of our stores.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related-section">
+      <div class="section-header animate-on-scroll">
+        <span class="section-label">You May Also Like</span>
+        <h2 class="section-title">Related Products</h2>
+      </div>
+      <div class="products-grid">
+        <div class="product-card animate-on-scroll">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&q=80" alt="Velocity Court Elite" loading="lazy">
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-category">Basketball</div>
+            <h3 class="product-card-name">Velocity Court Elite</h3>
+            <a href="product.html?id=v2" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+        <div class="product-card animate-on-scroll delay-100">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=600&h=600&fit=crop&q=80" alt="Velocity Trainer X" loading="lazy">
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-category">Training</div>
+            <h3 class="product-card-name">Velocity Trainer X</h3>
+            <a href="product.html?id=v4" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+        <div class="product-card animate-on-scroll delay-200">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop&q=80" alt="Velocity Walk Comfort" loading="lazy">
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-category">Walking</div>
+            <h3 class="product-card-name">Velocity Walk Comfort</h3>
+            <a href="product.html?id=v5" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+        <div class="product-card animate-on-scroll delay-300">
+          <div class="product-card-image">
+            <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=600&fit=crop&q=80" alt="Velocity Trail Blazer" loading="lazy">
+          </div>
+          <div class="product-card-info">
+            <div class="product-card-category">Outdoor</div>
+            <h3 class="product-card-name">Velocity Trail Blazer</h3>
+            <a href="product.html?id=v6" class="product-card-btn">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><span style="font-size:1.5rem">⚡</span><span>Velocity</span></div>
+        <p class="footer-desc">Premium footwear and apparel engineered for performance, comfort, and everyday style.</p>
+      </div>
+      <div>
+        <h4 class="footer-heading">Company</h4>
+        <div class="footer-links">
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="collections.html" class="footer-link">Collections</a>
+          <a href="gallery.html" class="footer-link">Gallery</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Support</h4>
+        <div class="footer-links">
+          <a href="contact.html" class="footer-link">Store Locator</a>
+          <a href="contact.html" class="footer-link">FAQs</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-links">
+          <a href="mailto:hello@velocity.com" class="footer-link">hello@velocity.com</a>
+          <a href="tel:+15551234567" class="footer-link">+1 (555) 123-4567</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Velocity. All rights reserved.</p>
+      <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

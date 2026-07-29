@@ -1,0 +1,301 @@
+[
+  {
+    "id": "v1",
+    "name": "Velocity Air Pro",
+    "category": "running",
+    "gender": "men",
+    "collection": "new",
+    "description": "Ultra-lightweight running shoe with responsive cushioning and breathable mesh upper.",
+    "features": [
+      "Responsive foam midsole",
+      "Breathable engineered mesh",
+      "Durable rubber outsole",
+      "Reflective details"
+    ],
+    "colors": [
+      "#EF4444",
+      "#1F2937",
+      "#FFFFFF"
+    ],
+    "sizes": [
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "10.5",
+      "11",
+      "12"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": "v2",
+    "name": "Velocity Court Elite",
+    "category": "basketball",
+    "gender": "men",
+    "collection": "bestseller",
+    "description": "High-top basketball shoe with ankle support and court-gripping traction.",
+    "features": [
+      "Ankle collar padding",
+      "Herringbone traction pattern",
+      "Zoom Air cushioning",
+      "Reinforced toe cap"
+    ],
+    "colors": [
+      "#1F2937",
+      "#F59E0B",
+      "#FFFFFF"
+    ],
+    "sizes": [
+      "7",
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": "v3",
+    "name": "Velocity Street",
+    "category": "lifestyle",
+    "gender": "women",
+    "collection": "new",
+    "description": "Casual sneaker with modern silhouette and all-day comfort.",
+    "features": [
+      "Memory foam insole",
+      "Suede and mesh upper",
+      "Flexible rubber sole",
+      "Minimalist design"
+    ],
+    "colors": [
+      "#EC4899",
+      "#1F2937",
+      "#F3F4F6"
+    ],
+    "sizes": [
+      "5",
+      "5.5",
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "10"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": "v4",
+    "name": "Velocity Trainer X",
+    "category": "training",
+    "gender": "men",
+    "collection": "bestseller",
+    "description": "Cross-training shoe built for gym sessions and high-intensity workouts.",
+    "features": [
+      "Flat stable base",
+      "Multi-directional traction",
+      "Reinforced overlays",
+      "Breathable knit upper"
+    ],
+    "colors": [
+      "#1F2937",
+      "#10B981",
+      "#FFFFFF"
+    ],
+    "sizes": [
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "10.5",
+      "11",
+      "12"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": ""
+  },
+  {
+    "id": "v5",
+    "name": "Velocity Walk Comfort",
+    "category": "walking",
+    "gender": "women",
+    "collection": "",
+    "description": "Maximum cushioning for long walks and everyday comfort.",
+    "features": [
+      "Ultra-soft midsole",
+      "Arch support",
+      "Slip-resistant outsole",
+      "Padded collar"
+    ],
+    "colors": [
+      "#8B5CF6",
+      "#1F2937",
+      "#F3F4F6"
+    ],
+    "sizes": [
+      "5",
+      "5.5",
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "10"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": ""
+  },
+  {
+    "id": "v6",
+    "name": "Velocity Trail Blazer",
+    "category": "outdoor",
+    "gender": "men",
+    "collection": "new",
+    "description": "Rugged trail shoe with waterproof protection and aggressive grip.",
+    "features": [
+      "Waterproof membrane",
+      "Rock plate protection",
+      "Aggressive lug pattern",
+      "Gusseted tongue"
+    ],
+    "colors": [
+      "#F59E0B",
+      "#1F2937",
+      "#78350F"
+    ],
+    "sizes": [
+      "7",
+      "8",
+      "8.5",
+      "9",
+      "9.5",
+      "10",
+      "10.5",
+      "11",
+      "12",
+      "13"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": "New"
+  },
+  {
+    "id": "v7",
+    "name": "Velocity Classic Low",
+    "category": "sneakers",
+    "gender": "women",
+    "collection": "bestseller",
+    "description": "Timeless low-top sneaker with premium leather and clean lines.",
+    "features": [
+      "Full-grain leather",
+      "Cushioned footbed",
+      "Vulcanized rubber sole",
+      "Classic silhouette"
+    ],
+    "colors": [
+      "#FFFFFF",
+      "#1F2937",
+      "#EF4444"
+    ],
+    "sizes": [
+      "5",
+      "5.5",
+      "6",
+      "6.5",
+      "7",
+      "7.5",
+      "8",
+      "8.5",
+      "9",
+      "10"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": "Best Seller"
+  },
+  {
+    "id": "v8",
+    "name": "Velocity Flex Tee",
+    "category": "apparel",
+    "gender": "men",
+    "collection": "",
+    "description": "Lightweight performance tee with moisture-wicking fabric.",
+    "features": [
+      "Dri-FIT technology",
+      "Anti-odor treatment",
+      "Flatlock seams",
+      "Reflective logo"
+    ],
+    "colors": [
+      "#1F2937",
+      "#EF4444",
+      "#3B82F6",
+      "#10B981"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&h=800&fit=crop&q=80"
+    ],
+    "badge": ""
+  }
+]

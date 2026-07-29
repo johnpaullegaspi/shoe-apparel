@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Velocity Flagship Store",
+    "address": "123 Performance Ave, Sport City, CA 90210",
+    "hours": "Mon–Sat: 10AM – 9PM | Sun: 11AM – 7PM",
+    "phone": "+1 (555) 123-4567"
+  },
+  {
+    "name": "Velocity Downtown",
+    "address": "456 Urban Blvd, Metro City, NY 10001",
+    "hours": "Mon–Sat: 10AM – 8PM | Sun: 12PM – 6PM",
+    "phone": "+1 (555) 234-5678"
+  },
+  {
+    "name": "Velocity Mall of America",
+    "address": "789 Mall Way, Bloomington, MN 55425",
+    "hours": "Mon–Sat: 10AM – 9PM | Sun: 11AM – 7PM",
+    "phone": "+1 (555) 345-6789"
+  }
+]

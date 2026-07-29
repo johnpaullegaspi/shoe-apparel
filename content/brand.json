@@ -1,0 +1,61 @@
+{
+  "title": "Our Story",
+  "subtitle": "Born from a passion for movement and a commitment to excellence.",
+  "paragraphs": [
+    "Founded in 2015, Velocity began with a simple mission: create footwear and apparel that empowers athletes and everyday movers alike. We believe that the right gear can transform not just performance, but confidence.",
+    "Every product we design undergoes rigorous testing by athletes at every level. From professional runners to weekend warriors, we listen, iterate, and refine until every stitch serves a purpose.",
+    "Sustainability isn't a buzzword for us — it's a responsibility. We're committed to reducing our environmental footprint through recycled materials, ethical manufacturing, and responsible packaging."
+  ],
+  "values": [
+    "Innovation",
+    "Sustainability",
+    "Performance",
+    "Community"
+  ],
+  "image": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=1000&fit=crop&q=80",
+  "stats": [
+    {
+      "value": "10M+",
+      "label": "Pairs Sold"
+    },
+    {
+      "value": "50+",
+      "label": "Countries"
+    },
+    {
+      "value": "500+",
+      "label": "Retail Stores"
+    },
+    {
+      "value": "98%",
+      "label": "Satisfaction"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2015",
+      "title": "The Beginning",
+      "description": "Velocity founded in a small garage with a vision to redefine athletic footwear."
+    },
+    {
+      "year": "2017",
+      "title": "First Collection",
+      "description": "Launched the inaugural running line, selling out within 48 hours."
+    },
+    {
+      "year": "2019",
+      "title": "Global Expansion",
+      "description": "Expanded to 20 countries and opened flagship stores in major cities."
+    },
+    {
+      "year": "2021",
+      "title": "Sustainability Pledge",
+      "description": "Committed to 100% recycled materials across all product lines by 2025."
+    },
+    {
+      "year": "2024",
+      "title": "Innovation Lab",
+      "description": "Opened state-of-the-art R&D facility focused on next-gen performance tech."
+    }
+  ]
+}

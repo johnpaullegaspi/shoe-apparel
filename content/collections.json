@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Summer Collection",
+    "description": "Lightweight designs for hot days and active lifestyles.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&h=750&fit=crop&q=80",
+    "url": "collections.html?collection=summer"
+  },
+  {
+    "name": "Running Essentials",
+    "description": "Everything you need to hit the pavement with confidence.",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=1200&h=750&fit=crop&q=80",
+    "url": "collections.html?collection=running"
+  },
+  {
+    "name": "Urban Lifestyle",
+    "description": "Street-ready style that transitions from day to night.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=1200&h=750&fit=crop&q=80",
+    "url": "collections.html?collection=lifestyle"
+  },
+  {
+    "name": "Outdoor Adventure",
+    "description": "Gear built for trails, mountains, and everything in between.",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=1200&h=750&fit=crop&q=80",
+    "url": "collections.html?collection=outdoor"
+  }
+]

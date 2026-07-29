@@ -1,0 +1,147 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+site_url: https://velocity-brand.netlify.app
+
+collections:
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "general"
+        label: "General"
+        file: "content/settings.json"
+        fields:
+          - {label: "Site Title", name: "site_title", widget: "string"}
+          - {label: "Tagline", name: "tagline", widget: "string"}
+          - {label: "Meta Description", name: "meta_description", widget: "text"}
+          - {label: "Contact Email", name: "contact_email", widget: "string"}
+          - {label: "Contact Phone", name: "contact_phone", widget: "string"}
+          - {label: "Facebook URL", name: "facebook", widget: "string", required: false}
+          - {label: "Instagram URL", name: "instagram", widget: "string", required: false}
+          - {label: "Twitter URL", name: "twitter", widget: "string", required: false}
+          - {label: "YouTube URL", name: "youtube", widget: "string", required: false}
+          - {label: "Address", name: "address", widget: "string"}
+
+  - name: "hero"
+    label: "Hero Section"
+    files:
+      - name: "hero"
+        label: "Hero"
+        file: "content/hero.json"
+        fields:
+          - {label: "Label", name: "label", widget: "string"}
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Highlighted Word", name: "highlight", widget: "string"}
+          - {label: "Subtitle", name: "subtitle", widget: "text"}
+          - {label: "Primary CTA", name: "cta_primary", widget: "string"}
+          - {label: "Primary CTA URL", name: "cta_primary_url", widget: "string"}
+          - {label: "Secondary CTA", name: "cta_secondary", widget: "string"}
+          - {label: "Secondary CTA URL", name: "cta_secondary_url", widget: "string"}
+
+  - name: "products"
+    label: "Products"
+    folder: "content"
+    filter: {field: "source", value: "products"}
+    create: true
+    slug: "{{id}}"
+    fields:
+      - {label: "Product ID", name: "id", widget: "string"}
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Category", name: "category", widget: "select", options: ["running","basketball","lifestyle","training","walking","outdoor","sneakers","apparel"]}
+      - {label: "Gender", name: "gender", widget: "select", options: ["men","women","unisex"]}
+      - {label: "Collection", name: "collection", widget: "select", options: ["","new","bestseller","sale"], required: false}
+      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Badge", name: "badge", widget: "string", required: false}
+      - label: "Features"
+        name: "features"
+        widget: "list"
+        field: {label: "Feature", name: "feature", widget: "string"}
+      - label: "Colors"
+        name: "colors"
+        widget: "list"
+        field: {label: "Color Hex", name: "color", widget: "string"}
+      - label: "Sizes"
+        name: "sizes"
+        widget: "list"
+        field: {label: "Size", name: "size", widget: "string"}
+      - label: "Images"
+        name: "images"
+        widget: "list"
+        field: {label: "Image URL", name: "image", widget: "image"}
+
+  - name: "categories"
+    label: "Categories"
+    folder: "content"
+    filter: {field: "source", value: "categories"}
+    create: true
+    fields:
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Description", name: "description", widget: "string"}
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "URL", name: "url", widget: "string"}
+
+  - name: "testimonials"
+    label: "Testimonials"
+    folder: "content"
+    filter: {field: "source", value: "testimonials"}
+    create: true
+    fields:
+      - {label: "Quote", name: "quote", widget: "text"}
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Role", name: "role", widget: "string"}
+      - {label: "Avatar", name: "avatar", widget: "image"}
+      - {label: "Rating", name: "rating", widget: "number", value_type: "int", min: 1, max: 5}
+
+  - name: "stores"
+    label: "Store Locations"
+    folder: "content"
+    filter: {field: "source", value: "stores"}
+    create: true
+    fields:
+      - {label: "Store Name", name: "name", widget: "string"}
+      - {label: "Address", name: "address", widget: "string"}
+      - {label: "Hours", name: "hours", widget: "string"}
+      - {label: "Phone", name: "phone", widget: "string"}
+
+  - name: "collections"
+    label: "Seasonal Collections"
+    folder: "content"
+    filter: {field: "source", value: "collections"}
+    create: true
+    fields:
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "URL", name: "url", widget: "string"}
+
+  - name: "brand"
+    label: "Brand Story"
+    files:
+      - name: "brand"
+        label: "Brand"
+        file: "content/brand.json"
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Subtitle", name: "subtitle", widget: "string"}
+          - label: "Paragraphs"
+            name: "paragraphs"
+            widget: "list"
+            field: {label: "Paragraph", name: "paragraph", widget: "text"}
+          - label: "Values"
+            name: "values"
+            widget: "list"
+            field: {label: "Value", name: "value", widget: "string"}
+          - {label: "Story Image", name: "image", widget: "image"}
+
+  - name: "gallery"
+    label: "Gallery Images"
+    folder: "content"
+    filter: {field: "source", value: "gallery"}
+    create: true
+    fields:
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "Caption", name: "caption", widget: "string"}
